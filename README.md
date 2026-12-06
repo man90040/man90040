@@ -135,7 +135,6 @@ with local debugging and ongoing improvements.
 
 - English — C2
 - German — A2
-- Hindi
 
 ---
 
