@@ -86,6 +86,8 @@ and ongoing engineering improvements.
 - Kotlin / Java Software Engineer
 - Android Automotive Engineer
 - Mobile Application Developer
+- Data Analyst
+- Power Bi
 
 Based in Berlin and open to relocation within Germany.
 
